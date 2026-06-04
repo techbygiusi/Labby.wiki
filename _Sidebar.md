@@ -9,7 +9,7 @@
 ## Features
 
 - [Features](Features)
-- [Rack View](Rack-View)
+- [Rack View](Rack‐View)
 - [Tree and Graph View](Tree-and-Graph-View)
 - [IP View](IP‐View)
 - [Themes](Themes)
