@@ -21,7 +21,7 @@
 
 ## Demo & Help
 
-- [Demo Site](Demo-Site)
+- [Demo Site](Demo‐Site)
 - [Troubleshooting](Troubleshooting)
 
 ---
