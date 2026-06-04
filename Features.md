@@ -10,7 +10,7 @@
 - 🧭 Config tutorial built directly into the Config dialog
 - 🗄️ Persistent server-side storage saved in JSON on the backend
 
-<img alt="Labby" src="https://github.com/user-attachments/assets/8273d09a-2548-46c6-960e-9c30dc4db392" />
+<img alt="Labby" src="https://github.com/user-attachments/assets/4c2019b3-a38f-493f-8d2e-1d7306d1cd71" />
 
 ---
 
