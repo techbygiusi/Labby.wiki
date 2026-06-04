@@ -101,23 +101,3 @@ Track your hardware, VMs, LXCs, apps, networks, rack layouts and relationships i
 
 ---
 
-## 🚀 Fast Start
-
-```bash
-docker compose up --build -d
-```
-
-Open:
-
-```text
-http://localhost:8080
-```
-
-Stop:
-
-```bash
-docker compose down
-```
-
-More details: [Installation](Installation)
-
