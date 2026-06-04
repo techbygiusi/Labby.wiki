@@ -10,7 +10,7 @@
 - 🧭 Config tutorial built directly into the Config dialog
 - 🗄️ Persistent server-side storage saved in JSON on the backend
 
-<img width="3840" height="2160" alt="Labby" src="https://github.com/user-attachments/assets/8273d09a-2548-46c6-960e-9c30dc4db392" />
+<img alt="Labby" src="https://github.com/user-attachments/assets/8273d09a-2548-46c6-960e-9c30dc4db392" />
 
 ---
 
@@ -30,7 +30,7 @@
 
 Supported hardware types include Server, Router/Gateway, Switch, Hypervisor, NAS, Backup and PC.
 
-<img width="1920" height="1080" alt="Screenshot 2026-06-04 121546" src="https://github.com/user-attachments/assets/3d7ee761-db8b-4da3-9700-3602c971d419" />
+<img alt="Screenshot 2026-06-04 121546" src="https://github.com/user-attachments/assets/3d7ee761-db8b-4da3-9700-3602c971d419" />
 
 ---
 
