@@ -24,7 +24,7 @@ Track your hardware, VMs, LXCs, apps, networks, rack layouts and relationships i
 ## 📚 Wiki Navigation
 
 - [Installation](Installation)
-- [Quick Start](Quick-Start)
+- [Quick Start](Quick‐Start)
 - [Features](Features)
 - [Rack View](Rack-View)
 - [Tree and Graph View](Tree-and-Graph-View)
