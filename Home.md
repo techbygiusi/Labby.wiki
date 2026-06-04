@@ -44,7 +44,7 @@ Track your hardware, VMs, LXCs, apps, networks, rack layouts and relationships i
 <table>
   <tr>
     <td align="center">
-      <img width="1920" height="1080" alt="Screenshot 2026-06-04 121522" src="https://github.com/user-attachments/assets/ce9f13f0-0fbf-418b-8897-fe25348daa69" />
+      <img alt="Screenshot 2026-06-04 121522" src="https://github.com/user-attachments/assets/ce9f13f0-0fbf-418b-8897-fe25348daa69" />
       <br/>
       <sub><b>Dashboard</b></sub>
     </td>
