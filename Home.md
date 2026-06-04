@@ -44,7 +44,7 @@ Track your hardware, VMs, LXCs, apps, networks, rack layouts and relationships i
 
 ## Demo & Help
 
-- [Demo Site](Demo-Site)
+- [Demo Site](Demo‐Site)
 - [Troubleshooting](Troubleshooting)
 
 ---
