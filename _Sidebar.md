@@ -4,7 +4,7 @@
 
 - [Home](Home)
 - [Installation](Installation)
-- [Quick Start](Quick-Start)
+- [Quick Start](Quick‐Start)
 
 ## Features
 
